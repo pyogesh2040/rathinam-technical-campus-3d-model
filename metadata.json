@@ -1,0 +1,6 @@
+{
+  "name": "Rathinam 3D Campus Explorer",
+  "description": "Interactive 3D digital-twin campus explorer for Rathinam Techzone Campus, Eachanari, Coimbatore (Plus Code WXMG+7Q, PIN 641021).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
